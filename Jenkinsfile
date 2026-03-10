@@ -12,7 +12,7 @@ pipeline {
             }
         }
 
-        stage('Hello World') {
+        stage('Sample') {
             steps {
                 bat '''
                 @echo on
@@ -23,7 +23,7 @@ pipeline {
             }
         }
 
-        stage('Hello Wipro') {
+        stage('Sample2') {
             steps {
                 bat '''
                 @echo on
@@ -34,7 +34,7 @@ pipeline {
             }
         }
 
-        stage('Hello Jenkins') {
+        stage('Sample3') {
             steps {
                 bat '''
                 @echo on
